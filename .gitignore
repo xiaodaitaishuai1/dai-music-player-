@@ -1,0 +1,39 @@
+# Local build inputs and outputs
+/input/
+/local/
+/tools/
+/.build/
+
+# Generated Android artifacts
+*.apk
+*.aab
+*.dex
+*.idsig
+*.so
+*.ap_
+
+# The release APK is committed; everything else under artifacts stays local
+/artifacts/*
+!/artifacts/dai-music-player.apk
+
+# Signing material and local configuration
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+.env
+.env.*
+secrets.json
+keystore.properties
+
+# Python and editor caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
